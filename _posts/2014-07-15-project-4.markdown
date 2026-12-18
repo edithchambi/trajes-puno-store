@@ -10,5 +10,5 @@ alt: Traje de Diablada Puneña
 project-date: Diciembre 2026
 client: Alquiler y Venta - Puno
 category: Danzas con Traje de Luces
-description: Traje tradicional de Diablada con bordados en hilos metálicos, careta artesanal y capa decorada para festividades en Puno.
+description: Traje tradicional de Diablada con bordados en hilos metálicos, careta artesanal y capa decorada para concursos y festividades en Puno.
 ---
