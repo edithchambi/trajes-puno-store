@@ -4,8 +4,8 @@ subtitle: Alquiler y Venta - Damas y Jóvenes
 layout: default
 modal-id: 10
 date: 2026-12-18
-img: morenada jpg.jpg
-thumbnail: morenada jpg.jpg
+img: morenada.jpg
+thumbnail: morenada.jpg
 alt: Traje de Cholita Puneña
 project-date: Colección 2026
 client: Eventos, Concursos y Candelaria
