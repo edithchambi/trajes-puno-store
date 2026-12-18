@@ -1,14 +1,14 @@
 ---
-title: Trajes Típicos para Niños y Escolares
-subtitle: Concursos, Actuaciones y Desfiles
+title: Trajes Típicos para Niños y Delegaciones
+subtitle: Alquiler y Confección - Actuaciones y Desfiles Escolares
 layout: default
 modal-id: 12
 date: 2026-12-18
-img: treehouse.png
-thumbnail: treehouse-thumbnail.png
+img: kullawa jpg.jpg
+thumbnail: kullawa jpg.jpg
 alt: Trajes Típicos para Niños
-project-date: Colección Escolar 2026
-client: Instituciones Educativas de Puno
-category: Niños y Niñas
-description: Polleritas, sombreros, ponchos y trajes completos cómodos y ligeros para niños y niñas en actuaciones escolares, pasacalles y eventos culturales (Alquiler desde S/ 35).
+project-date: Colección 2026
+client: Colegios, Jardines y Presentaciones
+category: Niños y Delegaciones
+description: Línea infantil de trajes típicos del altiplano con acabados cómodos, seguros y coloridos para actuaciones escolares, pasacalles y concursos en Puno.
 ---
