@@ -28,3 +28,10 @@ View this jekyll theme in action [here](https://y7kim.github.io/agency-jekyll-th
 
 =========
 For more details, read [documentation](http://jekyllrb.com/)
+## Estructura del Proyecto - Trajes del Altiplano
+
+- **`index.html` / `index.markdown`:** Página principal con el catálogo de trajes típicos de Puno.
+- **`_config.yml`:** Archivo de configuración general del sitio estático y rutas base.
+- **`assets/`:** Carpeta que almacena las imágenes de los trajes, hojas de estilo (CSS) y recursos visuales.
+- **`_posts/` / `_layouts/`:** Plantillas y entradas estructuradas para mostrar cada danza y vestimenta.
+
